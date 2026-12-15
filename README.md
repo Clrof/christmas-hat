@@ -2,6 +2,12 @@
 
 将任意 App 图标或 Logo 重塑为圣诞帽并戴在角色头像上——用图标内部的线条、色彩与核心符号直接构成圣诞帽的物理轮廓与帽尖装饰，而不是生硬地贴图。
 
+## 效果演示
+
+| Image 1（角色头像） | Image 2（App 图标） | 生成效果 |
+| :---: | :---: | :---: |
+| <img src="./assets/demo-character.jpg" width="220" alt="Character Avatar" /> | <img src="./assets/demo-icon.jpg" width="220" alt="App Icon" /> | <img src="./assets/demo-result.jpg" width="220" alt="Custom Santa Hat Result" /> |
+
 ---
 
 ## 快速使用（豆包 / Gemini 等 Chat 端）
@@ -40,6 +46,10 @@ npx skills add Clrof/christmas-hat
 ```text
 christmas-hat/
 ├── README.md
+├── assets/
+│   ├── demo-character.jpg
+│   ├── demo-icon.jpg
+│   └── demo-result.jpg
 └── skills/
     └── icon-to-santa-hat/
         └── SKILL.md
