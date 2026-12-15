@@ -52,14 +52,24 @@ Edit Image 1 (the character/avatar) by putting a custom Santa hat on the charact
 
 ## 作为 Agent Skill 安装
 
-本仓库同时遵循标准的 Agent Skills 规范，适用于支持 Skills 的客户端（如 Antigravity、Claude Code、Codex、Gemini CLI 等）。
+本仓库同时遵循标准的 Agent Skills 规范，适用于豆包工作及支持 Skills 的客户端（如 Antigravity、Claude Code、Codex、Gemini CLI 等）。
 
-### 命令行安装
+### 方式一：发送提示词让豆包工作 / AI 助手自动安装（推荐）
+直接复制下方中文提示词发送给豆包工作（或其他支持 GitHub / Skill 安装的智能体）：
+
+```text
+请帮我从 GitHub 安装并启用这个 Skill：
+1. 获取仓库内容：https://github.com/Clrof/christmas-hat （可使用 git clone https://github.com/Clrof/christmas-hat.git 或下载压缩包 https://github.com/Clrof/christmas-hat/archive/refs/heads/main.zip ）
+2. 读取其中的技能文件：skills/icon-to-santa-hat/SKILL.md
+3. 将其安装为我的可用技能（Skill），理解其中的步骤与规范，并告诉我安装完成及后续如何触发使用。
+```
+
+### 方式二：命令行安装
 ```bash
 npx skills add Clrof/christmas-hat
 ```
 
-### 手动安装
+### 方式三：手动安装
 将仓库中的 [`skills/icon-to-santa-hat`](./skills/icon-to-santa-hat) 目录复制到你的全局或项目技能目录中（如 `~/.agents/skills/icon-to-santa-hat/` 或 `.agents/skills/icon-to-santa-hat/`）。
 
 ### 目录结构
